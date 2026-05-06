@@ -18,6 +18,8 @@ final class BuyCreditsViewController: UIViewController {
         CreditPack(credits: 30, priceINR: 749, tag: nil),
         CreditPack(credits: 100, priceINR: 1999, tag: "🔥 Mega Pack")
     ]
+    
+    
 
     private var selectedPackIndex = 1
     private var selectedCurrency = "INR (₹)"
